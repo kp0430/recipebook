@@ -23,6 +23,12 @@ class HomeScreen extends StatelessWidget {
       'instructions':
           '1. Cook rice.\n2. Fry vegetables and eggs.\n3. Add rice and soy sauce.'
     },
+    {
+      'name': 'Alfredo Pasta',
+      'ingredients': ['Fettuccine Noodles', 'Butter', 'Heavy cream', 'Parmesan cheese (real parm not that powdered stuff)'],
+      'instructions':
+          '1. Cook fettuccine.\n2. Melt butter and add cream.\n3. Stir in cheese until melted in pan.\n4. Combine with pasta.'
+    },
   ];
 
   @override
